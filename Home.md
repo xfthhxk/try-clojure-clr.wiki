@@ -11,5 +11,7 @@ This is a toy project to get familiar with .NET and ClojureCLR.
 * ClojureCLR files have a `.cljr` suffix
 * In a `.cljc` file the CLR branch is specified via `:cljr`
 * nuget.org is the maven.org equivalent
+* nuget local cache is at `~/.nuget` similar to maven's `~/.m2`
 * A `.csproj` file is like a maven file for Java projects.
   - `<PackageReference>` points to code hosted on nuget.org
+* `dotnet restore` fixed some strange (to me) issue I had once
