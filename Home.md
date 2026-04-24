@@ -15,3 +15,10 @@ This is a toy project to get familiar with .NET and ClojureCLR.
 * A `.csproj` file is like a maven file for Java projects.
   - `<PackageReference>` points to code hosted on nuget.org
 * `dotnet restore` downloads and links NuGet libraries. If something goes haywire, this can be run to see if it fixes things
+* Properties have backing methods so can do `(map AssemblyName/.get_Name)` to access the `Name` property
+
+```clj
+(->> (.GetAssemblies (AppDomain/CurrentDomain))
+     (map Assembly/.GetName)
+     (map AssemblyName/.get_Name))
+```
